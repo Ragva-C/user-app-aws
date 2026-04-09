@@ -2,7 +2,7 @@ version: 0.2
 
 env:
   variables:
-    AWS_ACCOUNT_ID: "621541294877"
+    AWS_ACCOUNT_ID: "675266033857"
     AWS_REGION: "us-east-1"
     ECR_REPO_NAME: "practice-repo/user-service"
     SERVICE_NAME: "user-service"

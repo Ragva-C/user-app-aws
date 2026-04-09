@@ -63,7 +63,7 @@ public class CodeBuildStack extends Stack {
                 // =========================
 
                 ISource gitHubSource = Source.gitHub(GitHubSourceProps.builder()
-                        .owner("gowdamanju")
+                        .owner("Ragva-C")
                         .repo("user-app-aws")
                         .branchOrRef("main")
                         .build());
