@@ -11,6 +11,8 @@ sonar {
         property "sonar.host.url", System.getenv("SONAR_HOST_URL") ?: "https://sonarcloud.io"
         property "sonar.token", System.getenv("SONAR_TOKEN") ?: "d7be5af2e61239e198603d994052f48548d1eeb7"
         property "sonar.qualitygate.wait", "true"
+        property "sonar.coverage.jacoco.xmlReportPaths",
+                "$buildDir/reports/jacoco/test/jacocoTestReport.xml"
         // For SonarCloud, uncomment:
         // property "sonar.organization", "your-org-name"
     }
@@ -19,19 +21,6 @@ sonar {
 jacoco {
     toolVersion = "0.8.11"
 }
-
-test {
-    useJUnitPlatform()
-    finalizedBy jacocoTestReport
-}
-jacocoTestReport {
-    dependsOn test
-    reports {
-        xml.required = true   // REQUIRED for SonarQube
-        html.required = true
-    }
-}
-
 
 group = 'com.myorg'
 version = '0.1'
