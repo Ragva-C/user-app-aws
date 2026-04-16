@@ -3,13 +3,13 @@ plugins {
     id 'application'
     id 'org.springframework.boot' version '3.2.5'
     id 'io.spring.dependency-management' version '1.1.7'
-    id 'org.sonarqube' version '4.4.1.3373'
-    id 'jacoco'
+//    id 'org.sonarqube' version '4.4.1.3373'
+//    id 'jacoco'
 
 }
 //sonar {
 //    properties {
-//        property "sonar.projectKey", System.getProperty("sonar.projectKey") ?: "cdk-infra"
+//        property "sonar.projectKey", System.getProperty("sonar.projectKey") ?: "user-app-aws"
 //        property "sonar.organization", System.getProperty("sonar.organization") ?: "ragva-c"
 //        property "sonar.host.url", System.getProperty("sonar.host.url") ?: "https://sonarcloud.io"
 //        property "sonar.token", System.getProperty("sonar.token") ?: "d7be5af2e61239e198603d994052f48548d1eeb7"
@@ -20,10 +20,10 @@ plugins {
 //        // property "sonar.organization", "your-org-name"
 //    }
 //}
-
-jacoco {
-    toolVersion = "0.8.11"
-}
+//
+//jacoco {
+//    toolVersion = "0.8.11"
+//}
 
 group = 'com.myorg'
 version = '0.1'
@@ -38,9 +38,7 @@ repositories {
     mavenCentral()
 }
 
-application {
-    mainClass = 'com.myorg.app.CdkInfraApp'
-}
+
 
 dependencies {
     implementation 'software.amazon.awscdk:aws-cdk-lib:2.177.0'
